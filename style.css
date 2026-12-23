@@ -4,6 +4,7 @@ img{
 
 h1{
     color: aliceblue;
+    font-size: 60px;
 }
 
 body{
@@ -12,4 +13,17 @@ body{
 
 p{
     color: aquamarine;
+    font-size: 25px;
+}
+
+.container {
+    display: flex;
+    align-items:top;
+    gap: 20px;
+}
+
+.texto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
